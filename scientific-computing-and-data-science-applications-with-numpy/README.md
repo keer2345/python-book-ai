@@ -1,4 +1,4 @@
-# Python 科 学计算和数据科学应用：使用 Nurn.Py 、 SciPy 和 matplotlib - 2nd
+# Python 科学计算和数据科学应用：使用 Nurn.Py 、 SciPy 和 matplotlib - 2nd
 
 - Numerical Python: Scientific Computing and Data Science Applications with NumPy, SciPy and matplotlib, Second Edition
 
