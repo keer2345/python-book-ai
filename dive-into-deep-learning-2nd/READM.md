@@ -14,3 +14,7 @@
 - https://github.com/Miraclelucy/dive_into_deep_learning
 - https://github.com/sangyx/d2l-torch
 - https://github.com/datawhalechina/d2l-ai-solutions-manual
+
+## [基础篇](https://zh.d2l.ai/chapter_basics/)
+
+1. [预备知识](./notebooks/ch01-0.ipynb)
