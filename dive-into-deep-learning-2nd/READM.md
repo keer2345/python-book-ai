@@ -3,8 +3,8 @@
 - [Github 英文版](https://github.com/d2l-ai/d2l-en)
 - [Github 中文版](https://github.com/d2l-ai/d2l-zh)
   - [电子书](https://zh.d2l.ai/)
-
-论坛：
+- [Source Code](https://github.com/smolix/d2l-neu)
+  论坛：
 
 - https://discuss.d2l.ai/
 
