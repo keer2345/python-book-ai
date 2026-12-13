@@ -13,18 +13,24 @@
 
 ### 基本导入
 
+#### numpy
+
 ```py
 import numpy as np
 import sympy
-import matplotlib.pyplot as plt
 
 from scipy import linalg as la
 from scipy import optimize
+```
 
+#### matplotlib
+
+```py
+import matplotlib.pyplot as plt
 %matplotlib inline
 ```
 
-### 中文支持
+**matplotlib 中文支持**
 
 查看系统有哪些中文字体
 
@@ -43,4 +49,10 @@ print(fonts)
 plt.rcParams['font.sans-serif'] = ['Noto Sans CJK SC']
 # 解决负号 '-' 显示为方块的问题
 plt.rcParams['axes.unicode_minus'] = False
+```
+
+#### pandas
+
+```py
+import pandas as pd
 ```
