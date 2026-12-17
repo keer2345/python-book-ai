@@ -9,6 +9,7 @@
 
 ## PyTorch
 
+- [动手学习PyTorch建模与应用](./pytorch/动手学习PyTorch建模与应用/README.md)
 - [PyTorch Tutorials - Complete Beginner Course](./pytorch/pytorch_beginner_course/README.md)
 - [PyTorch in One Hour](./pytorch//pytorch_in_one_hour/README.md)
 - [【2027版】PyTorch 从入门到实战，通俗易懂，深度学习/人工智能/神经网络](./pytorch/pytorch_bilibili_BV1JLPaeoE4L/README.md)

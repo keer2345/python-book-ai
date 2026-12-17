@@ -1,0 +1,12 @@
+# 动手学习PyTorch建模与应用
+
+- 动手学习PyTorch建模与应用：从深度学习到大模型
+
+> Author: 王国平<br/>
+> ISBN: 9787302666592<br/>
+> Year: 2025<br/>
+
+目录：
+
+1. PtTorch 概述
+2. [PtTorch 数学基础](./notes/ch02.ipynb)
