@@ -9,6 +9,18 @@
 
 ![](./notebooks/images/2026-12-07_13-09-07.png)
 
+## 目录
+
+0. 前言
+1. 科学计算介绍
+2. [向量、矩阵和多维数组](./notebooks/ch02.ipynb)
+3. [符号计算](./notebooks/ch03.ipynb)
+4. [绘图和可视化](./notebooks/ch04.ipynb)
+5. [方程求解](./notebooks/ch05.ipynb)
+6. [优化](./notebooks/ch06.ipynb)
+7. [插值](./notebooks/ch07.ipynb)
+8. [积分](./notebooks/ch08.ipynb)
+
 ## 模块导入
 
 ### 基本导入
