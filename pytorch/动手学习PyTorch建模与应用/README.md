@@ -10,3 +10,5 @@
 
 1. PtTorch 概述
 2. [PtTorch 数学基础](./notes/ch02.ipynb)
+3. [数据预处理及常用工具](./notes/ch03.ipynb)
+4. [PtTorch 基础知识](./notes/ch04.ipynb)
