@@ -4,10 +4,6 @@
 
 - [PyTorch](./pytorch/README.md)
 
-## 强化学习
-
-- [rl-from-scratch](./rl-from-scratch/README.md)
-
 ## 导入包
 
 ### numpy

@@ -2,7 +2,7 @@
 
 - [源1](https://www.bilibili.com/video/BV1JLPaeoE4L)
 - [源2](https://www.bilibili.com/video/BV15cUKz2Ewq)
-  - ([学习中 21](https://www.bilibili.com/video/BV15cUKz2Ewq/?p=20))
+  - ([学习中 23](https://www.bilibili.com/video/BV15cUKz2Ewq/?p=23))
 
 1. [课程导学](./notes/ch00.ipynb)
    1
