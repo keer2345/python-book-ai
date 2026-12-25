@@ -1,8 +1,24 @@
 # Python Book about AI
 
-- [Numpy, Matplotlib, Panda](./numpy/README.md)
+## 分类
 
+- [Math](./math/README.md)
+- [Numpy, Matplotlib, Panda](./numpy/README.md)
+- [Deep Learning](deep-learning/README.md)
 - [PyTorch](./pytorch/README.md)
+- [LLM](./llm/README.md)
+
+## git 子模块管理
+
+比如：
+
+```shell
+cd llm/dive-into-llm
+git clone git@github.com:Lordog/dive-into-llms.git
+cd ../..
+git submodule add git@github.com:Lordog/dive-into-llms.git llm/dive-into-llm/dive-into-llms
+cat .gitmodules
+```
 
 ## 导入包
 

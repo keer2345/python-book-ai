@@ -1,0 +1,3 @@
+[submodule "llm/dive-into-llm/dive-into-llms"]
+	path = llm/dive-into-llm/dive-into-llms
+	url = git@github.com:Lordog/dive-into-llms.git

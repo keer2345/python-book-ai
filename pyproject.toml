@@ -13,6 +13,7 @@ dependencies = [
     "torch>=2.15.0",
     "torchaudio>=2.11.1",
     "torchvision>=0.29.2",
+    "transformers>=5.27.1",
     "tushare>=1.4.30",
 ]
 
