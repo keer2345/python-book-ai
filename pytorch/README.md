@@ -1,5 +1,6 @@
 # PyTorch
 
+- [Python 深度学习实战——基于 PyTorch](python-deep-learning-base-pytorch/README.md)
 - [动手学习PyTorch建模与应用](./learning-pytorch-modeling-and-app/README.md)
 - [PyTorch Tutorials - Complete Beginner Course](./pytorch_beginner_course/README.md)
 - [PyTorch in One Hour](./pytorch_in_one_hour/README.md)
