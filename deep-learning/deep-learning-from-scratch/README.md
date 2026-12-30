@@ -14,3 +14,4 @@
 1. [Python 入门](./notes/ch01.ipynb)
 2. [感知机](./notes/ch02.ipynb)
 3. [神经网络](./notes/ch03.ipynb)
+4. [神经网络的学习](./notes/ch04.ipynb) ing...
